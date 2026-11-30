@@ -1,0 +1,62 @@
+---
+title: "Using the Agent Cap Report as an Audit Trail"
+date: "2026-12-09"
+excerpt: "An agent cap report should show every deal that moved an agent's cap, deal by deal, so a disputed total can be answered from the record in minutes."
+readTime: "5 min read"
+keywords: ["agent cap report", "commission audit trail brokerage", "cap ledger real estate", "agent commission dispute records"]
+related: ["quickbooks-online-real-estate-brokerage", "brokerage-month-end-close-checklist"]
+publishAt: "2026-12-09T12:50"
+cluster: "B. Back-office and accounting"
+reader: "Bookkeeper"
+primaryKeyword: "agent cap report"
+---
+
+An agent cap report lists every confirmed deal that moved an agent's cap in a cap year, with what each deal contributed and the running total after it. That is the document that settles a dispute. An agent who believes they capped in October is not arguing about policy, they are arguing about arithmetic, and arithmetic you can print is the end of the conversation.
+
+![A $26,000 deal where the brokerage share of $7,800 is trimmed to the $7,700 of cap room left](/blog/agent-cap-report-audit-trail/crossing-deal-row-cap-report.svg "The crossing deal is the one agents query, and it is the one a running total explains without a meeting.")
+
+## What should an agent cap report show on each row?
+
+Four figures per deal, and the fourth is the one people actually want. Gross commission on the deal. How much of the brokerage's share counted toward the cap. The running total for the cap year after that deal. And how much is left before the agent caps.
+
+Example: one agent's year against an $18,000 cap, starting with $4,000 carried in from before the brokerage switched systems.
+
+| Row | Deal GCI | Toward cap | Total toward cap | Cap remaining |
+|---|---|---|---|---|
+| Carried in | | $4,000 | $4,000 | $14,000 |
+| Deal 1 | $12,000 | $3,600 | $7,600 | $10,400 |
+| Deal 2 | $9,000 | $2,700 | $10,300 | $7,700 |
+| Deal 3 | $26,000 | $7,700 | $18,000 | $0 |
+| Deal 4 | $14,000 | $0 | $18,000 | $0 |
+
+Deal 3 is the interesting line. A flat 30% of $26,000 would be $7,800, but only $7,700 of room was left, so the brokerage collected the room and the agent kept the other $100 along with the rest of her share. Deal 4 contributed nothing because she was already capped. If your current records cannot produce those two lines, you do not have an audit trail, you have a total.
+
+## Why does a zero in the toward cap column matter?
+
+Because a zero has two meanings and your agent will assume the wrong one. Either the agent was already capped when that deal closed, or the deal's type is set to sit outside the cap altogether, which is common for company-generated leads where the brokerage keeps collecting after an agent caps.
+
+Both are legitimate. Both look identical on a payout summary. A report that shows the deal with a zero, in date order, next to the running total makes the reason obvious from context. A report that silently omits capped deals invites the question of what else it left out.
+
+![The notification sent the moment an agent reaches their annual cap](/screenshots/splitre-cap-reached-notification.png "The cap is reached inside a single deal, not at a month boundary, which is why the deal level record is the one that answers questions.")
+
+Two other columns earn their place. A flat post-cap transaction fee is shown separately, as money paid after the cap rather than toward it, because folding it into the cap total would overstate how much the agent paid against the ceiling. And on a shared team cap the running total is the whole pool, so the report adds a line saying how much other members used between an agent's own deals. Without that line the agent's rows appear not to add up.
+
+## How do you use it at month end and at year end?
+
+Open it as the last step of the close, after everything for the period is confirmed. You are checking three things: that no agent is sitting a few hundred dollars from a cap you are about to miss, that every carried in balance still matches what you entered, and that the report's totals agree with the cap bars on the dashboard. Ours are computed from the same replay, so a disagreement means a deal was confirmed after you exported, not that one of them is wrong. The wider sequence is in the [brokerage month end checklist](/blog/brokerage-month-end-close-checklist).
+
+At year end the report becomes the backing document for each agent's annual summary. Download it as a CSV, which writes plain numbers with no currency symbols and dates in a format your accounting software will take, and keep it with the period's deal export. The steps are in [Setting Up Agent Caps](/docs/setting-up-agent-caps).
+
+One limit worth stating plainly. This is a record of what your brokerage calculated and collected, not a legal audit and not a substitute for your trust account reconciliation. SplitRE calculates and records. It never moves money, so nothing in the report proves a payment cleared.
+
+## Common questions
+
+### How long should we keep cap reports?
+
+Longer than you think you need to, and at minimum as long as your state requires brokerage transaction records, which varies. Ask your state real estate commission for the retention period that applies to you, and keep the export with the matching deal records rather than on its own.
+
+### What if an agent disputes a figure from two years ago?
+
+Switch the report to all years and pull that cap year. Each deal keeps the breakdown it was confirmed with, so a plan you have since edited does not change a past figure. To replay a single deal's math by hand, the [commission split calculator](/real-estate-commission-split-calculator) will reproduce it.
+
+Still reconstructing cap totals from a spreadsheet when an agent asks? [Open a free account](https://app.splitre.app/signup) and run your first 3 deals free to see what the report looks like on your own numbers.

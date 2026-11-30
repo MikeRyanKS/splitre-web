@@ -1,0 +1,56 @@
+---
+title: "How to Test Commission Software on Your Own Closed Deals"
+date: "2026-12-12"
+excerpt: "The only way to test commission software is to re-enter deals you already closed and paid, then compare agent by agent. A demo never finds the hard cases."
+readTime: "5 min read"
+keywords: ["test commission software", "commission software parallel run", "evaluate commission software brokerage", "commission software migration check"]
+related: ["best-commission-split-software-for-brokerages", "real-estate-commission-software-questions"]
+publishAt: "2026-12-12T14:25"
+cluster: "C. Switching and software evaluation"
+reader: "Broker-owner"
+primaryKeyword: "test commission software"
+---
+
+The way to test commission software is to re-enter ten deals you have already closed and paid, then compare each agent's net against what they actually received. A vendor demo runs on tidy sample data and proves nothing about your plans. Your own closed deals already contain every awkward case you will ever hit, and you know the right answer in advance.
+
+![The same ten closed deals run through your current spreadsheet and the software you are testing, then compared](/blog/test-commission-software-closed-deals/parallel-run-same-ten-deals.svg "You already know the answer for these ten. That is what makes them worth more than any demo dataset.")
+
+## Which ten deals should you pick?
+
+Not your ten most recent. Pick ten that between them cover the things your spreadsheet gets wrong, which usually means something like this: two ordinary deals as a baseline, one where an agent crossed their cap, one closed by an agent who had already capped, one carrying a referral or a relocation fee, one with two of your agents on it, one rental or lease at a flat fee, and one from an agent who joined part way through the year.
+
+If your brokerage uses a franchise royalty or a graduated split, add a deal that crosses a tier. Ten is enough to be revealing and few enough to finish in an evening. A hundred would tell you nothing extra, because the failures cluster in the same handful of rules.
+
+## How do you test commission software against what you actually paid?
+
+Enter the deals, then compare one number per agent per deal: agent net payout. Not the gross, not the brokerage's share. The net is where every rule in the chain lands, so if the net matches, the whole order of operations matched.
+
+Example of what you are looking for. An agent on a 70/30 split with an $18,000 cap had $16,200 collected from her when a $12,000 commission closed. A flat 30% would hand the brokerage $3,600 and leave her $8,400. But only $1,800 of cap room was left, so the brokerage can take $1,800 and she keeps $10,200. If your spreadsheet paid her $8,400, you have a $1,800 error sitting in last year's records, and the new system is right.
+
+That is the outcome worth preparing for: a difference does not automatically mean the software is wrong. Work out which of the two is correct before you decide anything, and trace every gap to a single rule rather than adjusting a figure until it matches. The usual culprits are a cap crossing split at the wrong place, a deduction taken after the split that belongs before it, and a cap year decided by the date you entered the deal rather than the date it closed.
+
+![The deals CSV import wizard, mapping spreadsheet columns to deal fields](/screenshots/splitre-import-deals-csv.png "Importing your closed deals as drafts lets you review each calculation before anything is confirmed and emailed.")
+
+## What should you do before you move the whole year across?
+
+Get your plans right first, because every other figure depends on them. Build the commission plan, set each agent's cap, enter what each agent has already paid toward that cap this year, then load deals. Skip the third step and every cap in the system starts from zero, which is the single most common migration error and the one your best producers notice first.
+
+Load historical deals as drafts rather than confirmed records while you are testing, so nothing emails an agent a statement for a deal they closed in March. Our CSV import defaults to drafts for exactly that reason, and the column mapping is covered in [importing agents and deals](/docs/importing-agents-and-deals-via-csv). Once the numbers agree, confirm them, and work through the rest of the move using [the switching checklist](/blog/switch-from-commission-spreadsheet).
+
+Two honest notes about testing ours. You get your first 3 confirmed deals free with no card, which is enough to prove the hard cases but not an entire back year, and what happens after that is on the [pricing page](/pricing). And a test can only check what the software is for. It calculates and records commissions. It does not store contracts, chase signatures or replace a transaction management tool, so none of that will appear in your comparison.
+
+## Common questions
+
+### How long does a ten deal test take?
+
+An evening for most independent offices, once the plans are built. The plans are the slow part, and you need them anyway, so it is not time you lose if you decide against the product.
+
+### What if the software cannot reproduce one of my plans at all?
+
+Then you have found the answer early and cheaply, which is the point. Ask specifically how the rule would be set up rather than whether it is supported, because the second question gets a yes from everyone. A single deal run through the [free commission split calculator](/real-estate-commission-split-calculator) is a quick first filter before you build anything.
+
+### Should we keep the spreadsheet running in parallel?
+
+Keep it for one full month after you switch, then stop. Any longer and you are maintaining two systems and trusting neither.
+
+Ready to put your awkward ten through it? [Open a free account](https://app.splitre.app/signup), build one plan, and run your first 3 deals free against payouts you already know.

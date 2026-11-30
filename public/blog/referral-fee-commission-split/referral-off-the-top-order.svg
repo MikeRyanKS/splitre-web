@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="A fourteen thousand four hundred dollar gross commission with a twenty percent outside referral and a six percent franchise royalty taken off the top, leaving ten thousand six hundred and fifty six dollars to split seventy thirty.">
+  <rect x="0" y="0" width="1200" height="630" fill="#f9fafb"/>
+  <text x="60" y="74" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="40" font-weight="700" fill="#111827">What comes off before the split</text>
+
+  <rect x="60" y="112" width="1080" height="84" rx="10" fill="#4f46e5"/>
+  <text x="84" y="164" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#ffffff">Gross commission $14,400</text>
+
+  <rect x="60" y="220" width="528" height="84" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="84" y="272" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" fill="#374151">Outside referral, 20 percent: $2,880</text>
+
+  <rect x="612" y="220" width="528" height="84" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="636" y="272" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" fill="#374151">Franchise royalty, 6 percent: $864</text>
+
+  <rect x="60" y="328" width="1080" height="84" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+  <text x="84" y="380" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#4338ca">Left to split: $10,656</text>
+
+  <rect x="60" y="436" width="528" height="100" rx="10" fill="#10b981"/>
+  <text x="84" y="498" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#ffffff">Agent, 70 percent: $7,459.20</text>
+
+  <rect x="612" y="436" width="528" height="100" rx="10" fill="#4338ca"/>
+  <text x="636" y="498" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#ffffff">Brokerage, 30 percent: $3,196.80</text>
+
+  <text x="60" y="586" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#111827">Only the brokerage column counts toward her cap.</text>
+</svg>
