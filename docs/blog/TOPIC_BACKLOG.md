@@ -48,7 +48,7 @@ Product-tie notes are for the writer: verify every product claim in `docs/HOW_IT
 | B31 | Plan Changes Without Rewriting History: Why Closed Deals Should Never Change | C | BO | edit commission plan past deals | `plan-changes-closed-deals-never-change` | published | Confirmed deals keep their recorded numbers; trust and audit angle. |
 | B32 | Referral Fees on a Real Estate Deal: Where They Come Off the Top | A | BO | real estate referral fee commission split | `referral-fee-commission-split` | queued | Referral comes off gross before the split; franchise fee base toggle. |
 | B33 | How to Keep Agents Happy With Commission Transparency | D | BO | explain commission splits to agents | `agent-commission-transparency` | queued | Statements by email, share link, year-end summary. Primary keyword narrowed 2026-11-23: "commission transparency" SERPs are all consumer-side disclosure (NAR settlement, buyer-agent commissions), a different intent, so the post targets explaining your own plan to your own agents. |
-| B34 | Commission Software Pricing Models: Per Seat, Per Transaction, Flat Tier, Pay Per Deal | C | BO | commission software pricing | `commission-software-pricing-models` | queued | Framework only. No figures, no named competitor prices. |
+| B34 | Commission Software Pricing Models: Per Seat, Per Transaction, Flat Tier, Pay Per Deal | C | BO | commission software pricing | `commission-software-pricing-models` | published | Framework only. No figures, no named competitor prices. |
 
 ## Priority 3 (revisit with Search Console data)
 
