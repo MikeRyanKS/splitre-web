@@ -6,6 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "check:facts": "node --experimental-strip-types --no-warnings scripts/check-marketing-facts.mjs",
+    "check:product-ref": "node --experimental-strip-types --no-warnings scripts/check-product-reference.mjs",
     "start": "next start"
   },
   "dependencies": {

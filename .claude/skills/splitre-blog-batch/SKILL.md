@@ -56,23 +56,23 @@ Harvest the real phrasings and questions from the results. They become your H2s 
 
 If a post needs a statistic, fetch it from the primary source and link it. If you cannot, **write the mechanism instead of a number**. Verify external facts (IRS forms and thresholds, competitor pages, NAR) at write time or leave them out. Cluster C: competitor facts only from the competitor's own live pages, fetched in this run; no competitor price comparisons.
 
-Read the product truth you will rely on. Every SplitRE behavior you state must be traceable to a line in it.
+Read the product truth you will rely on. Every SplitRE behavior you state must be traceable
+to a line in it.
 
-The authoritative source is `docs/HOW_IT_WORKS_splitRe.md` in the **app** repository
-`MikeRyanKS/splitre`, which is private and is NOT this repository. Check for it first:
+**`docs/PRODUCT_REFERENCE.md` in this repository is that truth.** It is a marketing-safe
+subset of the app repo's private `docs/HOW_IT_WORKS_splitRe.md`, mirrored here so this run
+works whether or not the app repo is reachable. Read it in full before writing. Two rules it
+carries and you must follow: `MARKETING_FACTS.md` wins over it for anything said in public,
+and never quote it verbatim as copy.
 
-```bash
-ls ../docs/HOW_IT_WORKS_splitRe.md 2>/dev/null || gh repo view MikeRyanKS/splitre >/dev/null 2>&1 && echo "app repo reachable" || echo "app repo NOT reachable"
-```
+If the app repo happens to be checked out alongside this one, you may also read
+`../docs/HOW_IT_WORKS_splitRe.md` for deeper mechanism. Treat it as additional background
+only: it is private, so nothing in it that is absent from `PRODUCT_REFERENCE.md` or
+`MARKETING_FACTS.md` may appear in a post.
 
-- **If it is reachable** (a local checkout alongside this one, or `gh` access to clone it),
-  read it and use it as the product truth, as before.
-- **If it is not reachable** — which is the case for any run that has only this repository,
-  such as a cloud run — then `MARKETING_FACTS.md` and `content/docs/*.mdx` in this
-  repository are the only product truth you have. They are narrower. In that case you must
-  not state any SplitRE behavior that is not traceable to a line in them, and you must say
-  in your final report that you ran without the app repo and which topics you dropped or
-  softened because of it. Do not infer behavior, and do not guess to fill the gap.
+Do not state any SplitRE behavior that is not traceable to `PRODUCT_REFERENCE.md`,
+`MARKETING_FACTS.md` or `content/docs/*.mdx`. Do not infer behavior, and do not guess to fill
+the gap.
 
 ## Step 4: compute the worked example
 
@@ -153,7 +153,7 @@ These are enforced by the lint, but you are responsible for them first.
 - SplitRE **calculates and records**. It does not process payments, move money, hold trust funds, file taxes, or replace a compliance tool. QuickBooks is a **CSV export** with invoice and bill descriptions, never a sync or integration. Teams, shared caps and co-agent deals are on every plan.
 - Not for franchise-managed brokerages. No tech stack, hosting or database names. No invented numbers, customers, brokerages, quotes or testimonials.
 - Tax, legal, trust account, licensing: how it generally works, varies by state, confirm with a CPA or the state real estate commission. No state-by-state claims.
-- Only describe features that appear in `HOW_IT_WORKS_splitRe.md`. If a topic touches something SplitRE does not do (agent billing, revenue share, stock awards, recurring desk-fee billing, trust accounting, payments), say so plainly.
+- Only describe features that appear in `docs/PRODUCT_REFERENCE.md`. If a topic touches something SplitRE does not do (agent billing, revenue share, stock awards, recurring desk-fee billing, trust accounting, payments), say so plainly.
 
 ## Step 8: check your work
 

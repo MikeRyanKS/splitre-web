@@ -1,7 +1,9 @@
 name: Marketing facts freshness
 
 # Fails (and so emails the repo owner) when MARKETING_FACTS.md has not been
-# re-verified against the live site for 30 days.
+# re-verified against the live site for 30 days, or when
+# docs/PRODUCT_REFERENCE.md has not been re-mirrored from the app repo's
+# private HOW_IT_WORKS_splitRe.md for 60 days.
 on:
   schedule:
     - cron: '0 14 * * 1'
@@ -18,3 +20,4 @@ jobs:
           cache: 'npm'
       - run: npm ci
       - run: npm run check:facts -- --max-age=30
+      - run: npm run check:product-ref -- --max-age=60

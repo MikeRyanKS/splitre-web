@@ -20,6 +20,10 @@ jobs:
       # Fails the deploy if marketing claims have drifted from lib/pricing.ts
       # (see MARKETING_FACTS.md). Fix the copy or update the facts file.
       - run: npm run check:facts
+      # Safety gate only (no --max-age): refuses to publish if the product-reference
+      # mirror has picked up internal material or a price. Staleness is the weekly
+      # facts-freshness job's business, and must never block a deploy.
+      - run: npm run check:product-ref
 
       - run: npm run build
 
