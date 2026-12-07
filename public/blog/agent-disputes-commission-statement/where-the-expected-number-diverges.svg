@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="An agent expecting 75 percent of an 18,000 dollar gross commission expects 13,500 dollars, but the referral and franchise fees come off first, so the split applies to 12,420 dollars and the agent's share is 9,315 dollars.">
+  <rect x="0" y="0" width="1200" height="630" fill="#f9fafb"/>
+  <text x="60" y="74" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="700" fill="#111827">Where the agent's number and yours part company</text>
+
+  <text x="60" y="140" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#374151">Gross commission $18,000</text>
+  <rect x="60" y="160" width="1080" height="72" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+  <text x="90" y="206" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#4338ca">75% of this is $13,500, which is what she expected</text>
+
+  <text x="60" y="296" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#374151">Off the top first, on the gross</text>
+  <rect x="60" y="316" width="270" height="72" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+  <text x="90" y="362" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#111827">Referral $4,500</text>
+  <rect x="350" y="316" width="270" height="72" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+  <text x="380" y="362" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#111827">Franchise $1,080</text>
+
+  <text x="60" y="452" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" fill="#374151">The split applies to what is left, $12,420</text>
+  <rect x="60" y="472" width="760" height="76" rx="10" fill="#4f46e5"/>
+  <text x="96" y="520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="31" font-weight="700" fill="#ffffff">Her 75% share is $9,315</text>
+  <rect x="830" y="472" width="310" height="76" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+  <text x="862" y="520" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" fill="#374151">Brokerage $3,105</text>
+
+  <text x="60" y="596" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">The percentage was never wrong. The amount it applied to was.</text>
+</svg>

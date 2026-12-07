@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="One deal run two ways: a franchise royalty charged on the full gross commission gives the agent 7,452 dollars, while the same royalty charged after the referral comes off gives 7,614 dollars.">
+  <rect x="0" y="0" width="1200" height="630" fill="#f9fafb"/>
+  <text x="60" y="74" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="700" fill="#111827">Same deal, same plan, two answers</text>
+  <text x="60" y="120" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">$13,500 gross, a 25% referral, a 6% royalty, agent on 80%</text>
+
+  <rect x="60" y="164" width="520" height="340" rx="14" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <text x="96" y="218" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#4338ca">Royalty on the full gross</text>
+  <text x="96" y="276" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">6% of $13,500 is $810</text>
+  <text x="96" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Left to split: $9,315</text>
+  <rect x="96" y="380" width="448" height="80" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+  <text x="128" y="430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#111827">Agent gets $7,452</text>
+
+  <rect x="620" y="164" width="520" height="340" rx="14" fill="#ffffff" stroke="#7c3aed" stroke-width="4"/>
+  <text x="656" y="218" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" fill="#7c3aed">Royalty after the referral</text>
+  <text x="656" y="276" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">6% of $10,125 is $607.50</text>
+  <text x="656" y="332" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Left to split: $9,517.50</text>
+  <rect x="656" y="380" width="448" height="80" rx="10" fill="#eef2ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="688" y="430" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="32" font-weight="700" fill="#111827">Agent gets $7,614</text>
+
+  <rect x="60" y="534" width="1080" height="80" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="4"/>
+  <text x="100" y="584" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" fill="#111827">A $162 gap, and neither system is broken. They were asked different questions.</text>
+</svg>

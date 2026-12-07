@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Eight fields to record on every agent payout, grouped into what the deal produced and what the brokerage took, ending with the net amount paid.">
+  <rect x="0" y="0" width="1200" height="630" fill="#f9fafb"/>
+  <text x="60" y="74" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="700" fill="#111827">Capture these on the day, not in January</text>
+
+  <rect x="60" y="120" width="520" height="340" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="3"/>
+  <text x="96" y="172" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" font-weight="700" fill="#4338ca">What the deal produced</text>
+  <text x="96" y="228" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Deal number and closing date</text>
+  <text x="96" y="286" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Gross commission on the deal</text>
+  <text x="96" y="344" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">The agent's share before fees</text>
+  <text x="96" y="402" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Who the money was paid to</text>
+
+  <rect x="620" y="120" width="520" height="340" rx="14" fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+  <text x="656" y="172" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="29" font-weight="700" fill="#4338ca">What you took out</text>
+  <text x="656" y="228" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Brokerage share, and if capped</text>
+  <text x="656" y="286" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Each deduction by its own name</text>
+  <text x="656" y="344" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Pass through fees paid to others</text>
+  <text x="656" y="402" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" fill="#374151">Date the payment went out</text>
+
+  <rect x="60" y="494" width="1080" height="92" rx="14" fill="#ffffff" stroke="#10b981" stroke-width="4"/>
+  <text x="100" y="552" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" fill="#111827">January is then a lookup, not a reconstruction of what you meant to pay.</text>
+</svg>

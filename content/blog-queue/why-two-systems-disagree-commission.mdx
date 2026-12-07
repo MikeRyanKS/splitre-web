@@ -1,0 +1,63 @@
+---
+title: "Why Two Systems Disagree About the Same Commission"
+date: "2026-12-17"
+excerpt: "A commission calculation discrepancy between a spreadsheet and software traces to four things. How to find which one, in the order worth checking them."
+readTime: "5 min read"
+keywords: ["commission calculation discrepancy", "spreadsheet and software disagree commission", "commission fee base", "reconcile commission figures"]
+related: ["commission-calculation-mistakes", "best-commission-split-software-for-brokerages"]
+publishAt: "2026-12-17T14:25"
+cluster: "C. Switching and software evaluation"
+reader: "Broker-owner"
+primaryKeyword: "commission calculation discrepancy"
+---
+
+Two systems give two answers because they were asked slightly different questions. A commission calculation discrepancy almost always traces to one of four things: the amount a percentage fee was charged on, which cap year the deal landed in, how much cap room was left, or whether a fee came out before or after the split. Check those four in order.
+
+![One deal run two ways, a royalty on the full gross giving the agent $7,452 against $7,614 when charged after the referral](/blog/why-two-systems-disagree-commission/same-deal-two-fee-bases.svg "Neither column is a bug. The two systems were told to charge the royalty on different amounts.")
+
+## What causes a commission calculation discrepancy between two systems?
+
+Four things, and they are worth checking in this order because the first is the most common by a wide margin.
+
+- **The fee base.** A percentage fee can be charged on the gross commission or on what is left after an earlier fee has come off. Stack a referral and a franchise royalty on one deal and the two readings part company.
+- **Which side of the split a fee sits on.** An insurance fee in percentage mode is a percentage of the agent's own share, not of the gross. Put it on the wrong side and it changes by a factor of four or five.
+- **Cap room on the crossing deal.** The deal where an agent caps is the one every spreadsheet gets wrong, because the brokerage takes only the room that was left rather than its usual percentage.
+- **The cap year.** A deal that closed in December and was entered in January belongs to the old year, and a system keying off the entry date will disagree with one keying off the closing date.
+
+A fifth appears once you run graduated splits. A deal that crosses a tier threshold can be split across both tiers or charged entirely at the tier in effect when it started, and the two conventions are both defensible. [Seven mistakes a spreadsheet lets you make](/blog/commission-calculation-mistakes) covers the ones that survive into a second year unnoticed.
+
+## How do you find which fee base each system used?
+
+Take one deal that carries two percentage fees and compare the two subtotals rather than the final payout. If the gross agrees and the amount being split does not, the fee base is your answer and you can stop looking.
+
+**Example.** A $450,000 sale at 3% produces $13,500 of gross commission, with a 25% outside referral and a 6% franchise royalty, and the agent on 80%. Charge the royalty on the full gross and it is $810, leaving $9,315 to split, so the agent gets $7,452. Charge it on the $10,125 that remains after the referral and it is $607.50, leaving $9,517.50, so the agent gets $7,614. The gap is $162 on one deal. Neither system is broken. One of them matches your franchise agreement and the other does not.
+
+Settle that distinction in writing before you migrate anything, because it compounds quietly across a year of referral deals. Most franchise royalties are charged on the gross independently of other fees, which is why SplitRE does that by default and makes the other reading a setting. Where each number lives is in [creating commission plans](/docs/creating-commission-plans).
+
+![A deal entry screen with the line by line breakdown updating as the figures are entered](/screenshots/splitre-commission-deal-entry-calculator.png "A line by line preview is what makes a disagreement findable, because you can see which subtotal moved rather than only the final payout.")
+
+## What if both systems agree on the deal but not the year?
+
+Then you have a calendar problem rather than a math problem, and the deal itself is fine. Three things move a deal between cap years, all worth checking before you accuse the arithmetic.
+
+The closing date is the one that should decide it. A system that counts a deal when you typed it in will put every December closing entered in January into the wrong year, and the damage shows up on whichever agent was near their cap. Graduated tiers reset with the cap year too, so a misfiled deal can also change which tier a later deal was charged at. And a cap opening balance carried over from a previous system counts toward one cap year only, so a balance entered for last year should not still be suppressing a split this year.
+
+One honest limit. Where a plan has a "first N deals" rule, those deals are counted in the order they were confirmed rather than the order they closed, so confirming backdated deals out of sequence will not retroactively reshuffle them. Reopening breakdowns that have already been paid out would be worse than the inconsistency, so it stays.
+
+Software cannot settle which convention is correct for your brokerage either. It can only apply the one you chose consistently, which is the real argument for writing it down. [What to look for in commission software](/blog/best-commission-split-software-for-brokerages) covers the questions that surface this on a demo call.
+
+## Common questions
+
+### Which system should I trust when they disagree?
+
+Neither, until you have read your own plan document. The question is not which software is right but which reading matches what you agreed with your agents and your franchise, and that is a document question.
+
+### Is a small gap worth chasing?
+
+Yes, once. A $162 gap on one deal is a rounding argument. The same gap on every referral deal for a year is a pattern, and patterns are what you are looking for rather than totals.
+
+### How do I test one deal quickly?
+
+Put the sale price, split and fees into the [free commission split calculator](/real-estate-commission-split-calculator) and compare the subtotals, not just the payout. It will not know the agent's remaining cap room, so handle the crossing deal separately.
+
+Most disagreements are a settings question wearing a bug costume. SplitRE shows each stage of the deal as you enter it, lets you set which base a percentage fee is charged on, and keeps every confirmed deal on the figures it was recorded with. [Start with your first 3 deals free](https://app.splitre.app/signup) and run the deal you already argued about.
