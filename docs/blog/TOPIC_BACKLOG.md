@@ -58,7 +58,7 @@ Product-tie notes are for the writer: verify every product claim in `docs/HOW_IT
 | B36 | How to Start a Real Estate Brokerage: Set Up Your Commission Plan First | D | BO | how to start a real estate brokerage | `start-real-estate-brokerage-commission-plan` | skipped | Skipped 2026-11-30: "how to start a real estate brokerage" is owned by deep general guides (theclose, lwolf, NAR, zenbusiness) and narrowing it to the plan-first angle duplicates the published `commission-plan-design-brokerage`. Revisit only with a first-90-days angle that post does not cover. |
 | B37 | Real Estate Commission Split Calculator for Teams | A | BO | team commission split calculator | `team-commission-split-calculator` | planned | The free calculator omits teams on purpose; be honest and show the manual math. |
 | B38 | Dual Agency Commission Split: How to Calculate and Record It | A | BO | dual agency commission split | `dual-agency-commission-split` | planned | Co-agent math covers in-house both-sides deals. |
-| B39 | Using the Agent Cap Report as an Audit Trail | B | BK | agent cap report | `agent-cap-report-audit-trail` | queued | Cap report and its CSV. |
+| B39 | Using the Agent Cap Report as an Audit Trail | B | BK | agent cap report | `agent-cap-report-audit-trail` | published | Cap report and its CSV. |
 | B40 | Where Commission Management Fits in a Brokerage Software Stack | C | BO | brokerage software stack | `brokerage-software-stack-commission-management` | published | Not a transaction manager, not a CRM. Primary keyword narrowed 2026-11-23: the head term "real estate brokerage software" is owned by affiliate listicles and directories, so the post targets the stack framing instead. No competitor products named. |
 
 ## Priority 2 (added 2026-11-30)
